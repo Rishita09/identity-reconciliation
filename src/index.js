@@ -12,6 +12,9 @@ app.get("/ping", (req, res) => {
   res.json({ message: "pinging" });
 });
 
+const identifyRoute = require("./routes/identify");
+app.use("/identify", identifyRoute);
+
 app.listen(PORT, () => {
   console.log(`Server running on PORT: ${PORT}`);
 });
